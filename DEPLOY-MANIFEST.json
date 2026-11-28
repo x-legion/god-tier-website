@@ -1,0 +1,44 @@
+{
+  "audit_only": [
+    "research/**",
+    "installer/results/**"
+  ],
+  "excluded_from_dist": [
+    "research/**",
+    "installer/results/**",
+    "dist/**",
+    ".gitignore"
+  ],
+  "file_count": 24,
+  "files": {
+    "DEPLOYMENT.md": "499b78f759878a0011f8610570f0000efdb14b8f50b1ae6bbd703eff7baa1f87",
+    "LICENSE": "5bdcb296d2f0fa2643c8e14fd5b05a4b9b4e0d60ce29b96cd6f83419d6e2fd25",
+    "README.md": "758a9d8b0113a483e3ce74f1487b65f03212ec19de13a110bfa071b215cd0a3a",
+    "REWRITE-V4.md": "51a6dbb452772b4d92a39c884bafd416d5560943fb25f4812115fd30c7c475da",
+    "SKILL.md": "f31dd816cf70b6a6fe1fe7b7e2f6d1e1273f6b3554016e89184ec48bc12e4f39",
+    "check.sh": "92fe7f0653602bd1517ce7dce7a53ed4e6b67bc26712b997d2f1e7aabd1128a6",
+    "install.sh": "d77ccebca4d45e88246b249f377e8869b78cbeb0bbe0d47c34eb7789d7474081",
+    "installer/README.md": "d81b48dd2cf7900f5072d1ffa4f111925a008952338a9b84de9731c5b4694042",
+    "installer/install-skills.sh": "17ff52a60e5e56370953e54d6b56f6b69e13a12d00a176784a9b1754e35e54cb",
+    "installer/skills.manifest.json": "c23eb9f8ce34a2aa5ef67d05ae7f8ff27ae7a220815e7ffe9690173f2d2a804f",
+    "package.sh": "c3c9a71d9c7ce8720841101ef3ecf53725a2265f408378037ef67ed77c28c367",
+    "references/SKILL.v3.2.full.md": "4800986a0964f5fe848ab986fd6f9f2d7d08a197c7491e497b76d0d0e305ad0a",
+    "references/capabilities.json": "cfdd22b248934b06819f438a84f13a56b8c35324d9bdea799bdb1afdd625e220",
+    "references/capabilities.toon": "c1babad5d05071d8551a6fc2e3a62660f074989badcbdfce0de335b010853950",
+    "references/conflict.md": "f350029f0f6087f3722f162bb06ac6c3451828e198a8038d4e1634789f991423",
+    "references/core.json": "7971cd7348bb34d92453ec32f997ed330af928351405be304c1c975bacffbc5f",
+    "references/core.toon": "00fded264834e27d7c25651c2e0b9f718fdc71dbf6914ef4ef60fe8e76c0e954",
+    "references/provenance.md": "03ead3fd5ca3ea7cbfbcfddea772b93249dafffc9493b9c48301229d1b2a93f8",
+    "references/reference-anchor.md": "cdd53a1982a61003a78fc2b609e49dcf5401c7d60317944e2c0ebadbff1b83b1",
+    "references/visual-gate-anchor.md": "04cecdcf9378c902632dc2ad2f01a981d2ae064c03d2800560d0b926e41b275b",
+    "references/visual-gate.md": "ab9d891ac8a34ea9ae7a20b7a018a0dcff763399da704187629142b22fe38c59",
+    "scripts/payload-check.sh": "ba8484bf22071c9fbc02dcc8554dee941d261d18bce928acb465394090df368b",
+    "templates/compare-page.html": "089689ce84938ca40b4c2a40be96afed8ce6c9249cbf3720e5b92f8e339012e2",
+    "templates/compare-site.html": "b476d6278b3a6509d672b75e1a5caa890ae987cac114cffcc7b1d6217e1e13d5"
+  },
+  "generated": "2026-11-28",
+  "notes": "DEPLOY-MANIFEST.json is copied into the package by package.sh and is intentionally absent from the files map to avoid a self-hash.",
+  "schema": "god-tier-website.deploy-manifest/v1",
+  "source": "/home/xlegion/Work/god-tier-website",
+  "version": "4.0"
+}

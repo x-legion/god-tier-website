@@ -1,0 +1,3 @@
+# Visual-gate evidence rule
+
+When a task asks for award-tier website work, the visual gate is mandatory: render the page, score the frames against the design-critique rubric, name FAILs with the smallest fix, repair, recapture, re-score at most three rounds. Q3 and Q6 are PASSed only after this loop. If the rendered feedback channel is unavailable, mark the gate UNVERIFIED and do not convert UNVERIFIED into PASS in a wrap-up or comparison report.

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%%TITLE%%</title>
+<style>
+:root{--bg:#0b0d0c;--fg:#f4f1ea;--muted:#c0c9bd;--accent:#c8f24a;--line:#354036;--panel:#151a16}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+header{padding:2rem 4%;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(1.6rem,3.4vw,2.8rem);margin:0 0 .5rem;font-weight:600;letter-spacing:-.02em}
+p{margin:0;color:var(--muted)}
+.controls{display:flex;gap:.5rem;margin-top:1.25rem;flex-wrap:wrap}
+button{background:none;color:var(--fg);border:1px solid var(--line);padding:.6rem 1rem;min-height:44px;border-radius:4px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+main{padding:2rem 4%}
+.frames{display:grid;grid-template-columns:repeat(%%NUM_COLUMNS%%,minmax(0,1fr));gap:.8rem}
+.frames.mobile{gap:0;overflow-x:auto;padding-bottom:.8rem}
+@media(max-width:%%TABLET_BREAKPOINT%%px){.frames:not(.mobile){grid-template-columns:repeat(2,minmax(0,1fr))}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:4px;overflow:hidden;min-width:0}
+.panel-head{display:flex;justify-content:space-between;gap:.4rem;padding:.7rem .8rem;border-bottom:1px solid var(--line);font:11px ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase}
+.panel-head strong{color:var(--accent)}
+.panel-head span{color:var(--muted);text-align:right}
+.viewport{background:#fff;text-align:center}
+iframe{display:block;margin:0 auto;width:100%;height:820px;border:0;background:#fff;min-width:0}
+table{border-collapse:collapse;width:100%;margin-top:2.5rem;font-size:.88rem}
+caption{text-align:left;font:12px ui-monospace,monospace;letter-spacing:.1em;color:var(--accent);margin-bottom:.8rem;text-transform:uppercase}
+th,td{border-bottom:1px solid var(--line);padding:.75rem .5rem;text-align:left;vertical-align:top}
+thead th{color:var(--muted);font-weight:500}
+thead th:first-child{color:var(--accent);font-weight:600}
+tbody td{color:var(--muted)}
+body.reduced .frames iframe{height:620px}
+.links{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem;font:13px ui-monospace,monospace}
+.links a{color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:2px}
+footer{padding:2rem 4%;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+<h1>%%TITLE%%</h1>
+<p>%%SUBTITLE%%</p>
+<div class="controls" role="group" aria-label="Preview width">
+<button type="button" id="desktopBtn" aria-pressed="true">Desktop 100%</button>
+<button type="button" id="mobileBtn" aria-pressed="false">Mobile 390px</button>
+</div>
+</header>
+<main>
+<div class="frames" id="frames">
+%%FRAMES_BLOCK%%
+</div>
+<table>
+<caption>%%CAPTION%%</caption>
+<thead><tr>%%TH_HEADERS%%</tr></thead>
+<tbody>
+%%ROW_BLOCKS%%
+</tbody>
+</table>
+<div class="links">
+%%LINK_BLOCKS%%
+</div>
+</main>
+<footer>%%FOOTER%%</footer>
+<script>
+var f=document.getElementById('frames'),d=document.getElementById('desktopBtn'),m=document.getElementById('mobileBtn');
+function setM(on){f.classList.toggle('mobile',on);d.setAttribute('aria-pressed',String(!on));m.setAttribute('aria-pressed',String(on));}
+d.addEventListener('click',function(){setM(false)});m.addEventListener('click',function(){setM(true)});
+</script>
+</body>
+</html>
