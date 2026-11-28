@@ -2,11 +2,25 @@
 
 A portable, deployment-ready package for the canonical `god-tier-website` v4.0 skill: a compact TOON injection surface, a blocking UI/UX and motion taste bar, and the full C1–C117 capability archive.
 
+## Install in one line
+
+```bash
+npx skills add x-legion/god-tier-website --skill god-tier-website -g -y
+```
+
+Drop `-g` for project-local install, add `--copy` for real files instead of symlinks, or use the full URL form:
+
+```bash
+npx skills add https://github.com/x-legion/god-tier-website --skill god-tier-website -g -y
+```
+
+See [docs/installation.md](docs/installation.md) for the no-install prompt, agent targeting and manual install.
+
 ## Deploy
 
 ```bash
 bash check.sh          # validate manifest, hashes, gates and installer dry-run
-bash package.sh        # build dist/god-tier-website-v4.0.tar.gz and .zip
+bash package.sh        # build dist/god-tier-website-v4.0.1.tar.gz and .zip
 ```
 
 See `DEPLOYMENT.md` for the target-directory install step and what is excluded from the package.
@@ -31,6 +45,11 @@ A separate compact mirror is installed as `god-tier-website-core` for contexts t
 - `DEPLOY-MANIFEST.json` — exact deployment file list with SHA-256 hashes.
 - `check.sh`, `package.sh` — verification and reproducible packaging.
 - `REWRITE-V4.md` — measured v3.2 → v4.0 delta and verification notes.
+- `docs/` — installation, copyable prompt examples and the Q1–Q10 evidence contract.
+
+## Examples
+
+See [docs/examples.md](docs/examples.md) for copyable prompts covering landing pages, dashboards, editorial portfolios, motion fallbacks and design review.
 
 ## Gate bar
 

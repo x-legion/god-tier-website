@@ -2,7 +2,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DIST="$HERE/dist"
-NAME="god-tier-website-v4.0"
+NAME="god-tier-website-v4.0.1"
 TARGET="$DIST/$NAME"
 
 bash "$HERE/check.sh"

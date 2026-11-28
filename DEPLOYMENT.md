@@ -6,14 +6,22 @@ The deployable artifact is the packaged skill, not the research archive. `resear
 
 ```bash
 bash check.sh          # validates manifest, SKILL.md, gates and installer dry-run
-bash package.sh        # builds dist/god-tier-website-v4.0.tar.gz and .zip
+bash package.sh        # builds dist/god-tier-website-v4.0.1.tar.gz and .zip
 ```
 
-The package contains only the files listed in `DEPLOY-MANIFEST.json`, each with a recorded SHA-256. `check.sh` re-verifies those hashes.
+The package contains only the files listed in `DEPLOY-MANIFEST.json`, each with a recorded SHA-256. `check.sh` re-verifies those hashes. Current artifact: `god-tier-website-v4.0.1.tar.gz` / `.zip`.
 
 ## Install the skill
 
-Copy `SKILL.md` and `references/`, `scripts/` and `templates/` into the target skills directory. For this Hermes profile:
+Fastest path — the skills CLI handles the clone and agent linking:
+
+```bash
+npx skills add x-legion/god-tier-website --skill god-tier-website -g -y
+```
+
+Drop `-g` for project-local, add `--copy` for real files, or pass `-a <agents>` to target specific agents. Full details: [docs/installation.md](docs/installation.md).
+
+Manual copy:
 
 ```bash
 DEST="$HOME/.hermes/profiles/omh-tui/skills/creative/god-tier-website"
