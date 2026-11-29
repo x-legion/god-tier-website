@@ -2,6 +2,8 @@
 
 A portable, deployment-ready package for the canonical `god-tier-website` v4.0 skill: a compact TOON injection surface, a blocking UI/UX and motion taste bar, and the full C1–C117 capability archive.
 
+**Live showcase:** https://x-legion.github.io/god-tier-website/ — built with the skill itself. Source: [`site/`](site/).
+
 ## Install in one line
 
 ```bash
@@ -20,7 +22,7 @@ See [docs/installation.md](docs/installation.md) for the no-install prompt, agen
 
 ```bash
 bash check.sh          # validate manifest, hashes, gates and installer dry-run
-bash package.sh        # build dist/god-tier-website-v4.0.1.tar.gz and .zip
+bash package.sh        # build dist/god-tier-website-v4.1.0.tar.gz and .zip
 ```
 
 See `DEPLOYMENT.md` for the target-directory install step and what is excluded from the package.

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gates — god-tier-website</title>
+  <meta name="description" content="The Q1-Q10 binding gate contract: what each gate requires and which artifact proves it.">
+  <meta property="og:title" content="god-tier-website gates">
+  <meta property="og:type" content="website">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('gtw-theme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+        else if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-label="god-tier-website home">
+        <span class="wordmark-mark" aria-hidden="true">▚</span>
+        <span>god-tier<span class="wordmark-accent">/</span>website</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="install.html">Install</a>
+        <a href="examples.html">Examples</a>
+        <a href="gates.html" aria-current="page">Gates</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+        <span data-theme-label>Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="shell">
+        <span class="section-kicker">Quality contract</span>
+        <h1>Ten gates.<br>No evidence, no PASS.</h1>
+        <p class="lede">Each gate names a bar and the artifact that proves it. UNVERIFIED is terminal: a later phase, comparison wrap-up or verifier cannot promote it.</p>
+        <p><a class="button button--primary" href="GATE-REPORT.md">Read this site's gate report</a> <a class="button" href="examples.html">See prompts that trigger the gates</a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ledger-title">
+      <div class="shell">
+        <span class="section-kicker">Full ledger</span>
+        <h2 id="ledger-title">What each gate requires.</h2>
+        <table class="evidence-table">
+          <thead><tr><th scope="col">Gate</th><th scope="col">Bar</th><th scope="col">Artifact</th></tr></thead>
+          <tbody>
+            <tr id="q1"><td data-label="Gate">Q1 A11y</td><td data-label="Bar">0 critical/serious axe violations, keyboard path, focus ≥3:1, targets ≥24px, 320px reflow, no-JS fallback.</td><td data-label="Artifact">axe output and keyboard/reflow notes</td></tr>
+            <tr id="q2"><td data-label="Gate">Q2 Perf</td><td data-label="Bar">INP p75 ≤200ms, LCP ≤2.5s, CLS ≤0.1, 0 long tasks &gt;50ms, budget vetoes ≥1 feature.</td><td data-label="Artifact">lab trace and veto list</td></tr>
+            <tr id="q3"><td data-label="Gate">Q3 Visual</td><td data-label="Bar">Verdict ≥90/100, zero FAIL axes, top FAILs named with smallest fixes, repair/recapture ≤3 rounds.</td><td data-label="Artifact">critique and before/after captures</td></tr>
+            <tr id="q4"><td data-label="Gate">Q4 No slop</td><td data-label="Bar">Named model default and ordinary baseline, zero inherited tells without rationale, direction tokens in DESIGN.md.</td><td data-label="Artifact">anchor and design contract</td></tr>
+            <tr id="q5"><td data-label="Gate">Q5 Motion</td><td data-label="Bar">100% interactive states have timing/easing, reduced-motion rendered, zero unmotivated motion, micro ≤300ms.</td><td data-label="Artifact">state matrix and reduced-motion frame</td></tr>
+            <tr id="q6"><td data-label="Gate">Q6 Award</td><td data-label="Bar">CSSDA 40/30/30 ≥8.0 or Awwwards 40/30/20/10 ≥6.5, per-axis evidence, anchor, binding constraint.</td><td data-label="Artifact">per-axis self-assessment scorecard</td></tr>
+            <tr id="q7"><td data-label="Gate">Q7 GPU</td><td data-label="Bar">Capability checks, fallback at every viewport, zero blank canvases, pinned renderer, payload delta.</td><td data-label="Artifact">capability matrix and fallback captures, or explicit N/A</td></tr>
+            <tr id="q8"><td data-label="Gate">Q8 Fidelity</td><td data-label="Bar">Animation audit clear, compositor-only, text opacity ≥1, pause control, view transitions conform, no long task.</td><td data-label="Artifact">animation audit and motion frames</td></tr>
+            <tr id="q9"><td data-label="Gate">Q9 Content</td><td data-label="Bar">Provenance ledger complete, zero unsourced stats/quotes/logos, dual-mode parity, named refuse-list absence.</td><td data-label="Artifact">string | status | source ledger</td></tr>
+            <tr id="q10"><td data-label="Gate">Q10 Taste</td><td data-label="Bar">Beats named baseline on hierarchy, type, spacing and signature with rendered evidence; one named signature.</td><td data-label="Artifact">taste-delta table and captures</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="loop-gate-title">
+      <div class="shell">
+        <span class="section-kicker">Blocking sequence</span>
+        <h2 id="loop-gate-title">Q3, Q6 and Q10 cannot jump the queue.</h2>
+        <ol class="steps">
+          <li class="step"><span class="step-num">01</span><div><h3>Anchor</h3><p>Name references and baseline before any aesthetic decision.</p></div></li>
+          <li class="step"><span class="step-num">02</span><div><h3>Render</h3><p>Capture after the last edit at 1440, 768 and 390px and in required states.</p></div></li>
+          <li class="step"><span class="step-num">03</span><div><h3>Critique</h3><p>Score the rendered frames, name FAILs and the smallest fix that flips each one.</p></div></li>
+          <li class="step"><span class="step-num">04</span><div><h3>Repair</h3><p>Fix, recapture and rescore. Three rounds maximum.</p></div></li>
+        </ol>
+        <div class="note" style="margin-top: 24px;" data-reveal>
+          <p>Award scores are self-assessments against published weights. They are not a claim that CSSDA or Awwwards judged the work.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <a class="wordmark" href="index.html"><span class="wordmark-mark" aria-hidden="true">▚</span><span>god-tier<span class="wordmark-accent">/</span>website</span></a>
+        <p style="margin-top: 12px; font-size: 14px; color: var(--muted);">A compact standard for award-tier website work.</p>
+      </div>
+      <div><h2>Install</h2><ul><li><a href="install.html">One-line command</a></li><li><a href="install.html#manual">Manual copy</a></li><li><a href="https://github.com/x-legion/god-tier-website/releases">Releases</a></li></ul></div>
+      <div><h2>Learn</h2><ul><li><a href="examples.html">Prompt examples</a></li><li><a href="gates.html">Gate contract</a></li><li><a href="docs/gates-and-evidence.md">Repository docs</a></li></ul></div>
+      <div><h2>Project</h2><ul><li><a href="https://github.com/x-legion/god-tier-website">GitHub repository</a></li><li><a href="DESIGN.md">Design contract</a></li><li><a href="GATE-REPORT.md">Gate report</a></li></ul></div>
+    </div>
+    <div class="shell footer-meta">MIT licensed. Award scores are self-assessments, not third-party judgements.</div>
+  </footer>
+</body>
+</html>

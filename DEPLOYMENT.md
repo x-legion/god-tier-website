@@ -6,10 +6,10 @@ The deployable artifact is the packaged skill, not the research archive. `resear
 
 ```bash
 bash check.sh          # validates manifest, SKILL.md, gates and installer dry-run
-bash package.sh        # builds dist/god-tier-website-v4.0.1.tar.gz and .zip
+bash package.sh        # builds dist/god-tier-website-v4.1.0.tar.gz and .zip
 ```
 
-The package contains only the files listed in `DEPLOY-MANIFEST.json`, each with a recorded SHA-256. `check.sh` re-verifies those hashes. Current artifact: `god-tier-website-v4.0.1.tar.gz` / `.zip`.
+The package contains only the files listed in `DEPLOY-MANIFEST.json`, each with a recorded SHA-256. `check.sh` re-verifies those hashes. Current artifact: `god-tier-website-v4.1.0.tar.gz` / `.zip`.
 
 ## Install the skill
 

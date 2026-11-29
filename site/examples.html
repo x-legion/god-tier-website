@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Examples — god-tier-website</title>
+  <meta name="description" content="Copyable prompts for landing pages, dashboards, portfolios, motion fallbacks and design reviews using the god-tier-website skill.">
+  <meta property="og:title" content="god-tier-website examples">
+  <meta property="og:type" content="website">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('gtw-theme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+        else if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-label="god-tier-website home">
+        <span class="wordmark-mark" aria-hidden="true">▚</span>
+        <span>god-tier<span class="wordmark-accent">/</span>website</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="install.html">Install</a>
+        <a href="examples.html" aria-current="page">Examples</a>
+        <a href="gates.html">Gates</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+        <span data-theme-label>Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="shell">
+        <span class="section-kicker">Examples</span>
+        <h1>Say what you want judged.</h1>
+        <p class="lede">Copy a prompt, replace the product and reference names, and the skill has enough scope to produce an anchored design and an evidence-backed gate report.</p>
+        <div class="search-bar" role="search">
+          <label class="sr-only" for="example-search">Filter examples</label>
+          <input id="example-search" type="search" placeholder="Filter by landing page, motion, dashboard, audit…" data-example-search autocomplete="off">
+          <button class="clear-btn" type="button" data-clear-search>Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="examples-title">
+      <div class="shell">
+        <h2 id="examples-title" class="sr-only">Prompt examples</h2>
+        <div class="examples-grid">
+          <article class="example" data-search-item="landing page marketing observability startup linear vercel anchor taste">
+            <span class="section-kicker">Landing page</span>
+            <h3>Marketing site with a named anchor</h3>
+            <p>Expected: two named references plus a baseline, a declared signature, three-width captures and a Q3/Q6/Q10 evidence set.</p>
+            <div class="code-block">
+              <div class="code-bar"><span>Prompt</span><button class="copy-btn" type="button" data-copy-target="ex-1"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+              <pre><code id="ex-1">Use god-tier-website to build a landing page for an observability startup called Lattice. Anchor against Linear and Vercel; name one signature element we should own. Deliver DESIGN.md, rendered 1440/768/390 frames, and a Gate Report Q1-Q10. No unsourced stats, logos or quotes. Show the taste-delta table against the baseline.</code></pre>
+            </div>
+          </article>
+
+          <article class="example" data-search-item="dashboard analytics operational dense states performance inp">
+            <span class="section-kicker">Dashboard</span>
+            <h3>Dense product surface</h3>
+            <p>Expected: operational hierarchy, real product surfaces instead of decorative charts, and a named performance veto.</p>
+            <div class="code-block">
+              <div class="code-bar"><span>Prompt</span><button class="copy-btn" type="button" data-copy-target="ex-2"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+              <pre><code id="ex-2">Build a dense analytics dashboard with god-tier-website. Primary direction: operational. Use real-looking product surfaces instead of decorative charts. Cover default, hover, focus-visible, loading, error and empty states. Keep INP p75 <=200ms and list any feature vetoed by the performance budget.</code></pre>
+            </div>
+          </article>
+
+          <article class="example" data-search-item="portfolio editorial photographer motion hero signature effect">
+            <span class="section-kicker">Portfolio</span>
+            <h3>Editorial work with one hero effect</h3>
+            <p>Expected: one chosen direction with a reason, one declared signature, and no competing marquee, glass or gradient surfaces.</p>
+            <div class="code-block">
+              <div class="code-bar"><span>Prompt</span><button class="copy-btn" type="button" data-copy-target="ex-3"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+              <pre><code id="ex-3">Use god-tier-website for a photographer's editorial portfolio. Pick one primary direction from the skill's four options and justify it against the reference pages you name. One hero effect only. No marquee, glass cards or gradient blobs unless you name why.</code></pre>
+            </div>
+          </article>
+
+          <article class="example" data-search-item="motion webgpu fallback reduced motion scroll audit q7 q8">
+            <span class="section-kicker">Motion</span>
+            <h3>Scroll motion with a real fallback</h3>
+            <p>Expected: capability checks, fallback frames at every viewport, rendered reduced-motion branch and a clear animation audit.</p>
+            <div class="code-block">
+              <div class="code-bar"><span>Prompt</span><button class="copy-btn" type="button" data-copy-target="ex-4"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+              <pre><code id="ex-4">Use god-tier-website to build a product hero with scroll-driven motion and a WebGPU fallback. Show the reduced-motion branch on the rendered frame, keep text opacity at 1, and record the animation audit before claiming Q8 PASS.</code></pre>
+            </div>
+          </article>
+
+          <article class="example" data-search-item="review audit existing page file line findings q1 q10 critique">
+            <span class="section-kicker">Review</span>
+            <h3>Audit an existing page</h3>
+            <p>Expected: file:line findings, a Q1–Q10 score, top FAILs with smallest fixes, and no PASS without fresh captures.</p>
+            <div class="code-block">
+              <div class="code-bar"><span>Prompt</span><button class="copy-btn" type="button" data-copy-target="ex-5"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+              <pre><code id="ex-5">Audit this page with god-tier-website. Use the C1-C117 appendix only where a rule applies. Report file:line findings, score Q1-Q10, name the top three FAIL axes with the smallest change that flips each one, and stop at three repair rounds.</code></pre>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" data-empty-state hidden>
+          <p>No examples match that filter.</p>
+          <button class="clear-btn" type="button" data-clear-search>Clear search</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="weak-title">
+      <div class="shell">
+        <span class="section-kicker">Prompt contrast</span>
+        <h2 id="weak-title">A vague brief cannot pass Q4.</h2>
+        <div class="feature-grid">
+          <article class="feature" data-reveal>
+            <h3>Weak</h3>
+            <p>“Make me a cool modern website with animations.” No anchor, no product surface, no state coverage and no evidence target.</p>
+          </article>
+          <article class="feature feature--lead" data-reveal>
+            <h3>Strong</h3>
+            <p>Name the direction, the references, the baseline, the states and the artifacts. The skill then has something concrete to judge against.</p>
+            <div class="code-block">
+              <div class="code-bar"><span>Prompt</span><button class="copy-btn" type="button" data-copy-target="ex-6"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+              <pre><code id="ex-6">Use god-tier-website to build a bold/expressive landing page for an AI note-taking app. Anchor against two named pages and one ordinary-output baseline. Produce DESIGN.md, rendered 1440/768/390 frames, a provenance ledger, and a Gate Report Q1-Q10.</code></pre>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <a class="wordmark" href="index.html"><span class="wordmark-mark" aria-hidden="true">▚</span><span>god-tier<span class="wordmark-accent">/</span>website</span></a>
+        <p style="margin-top: 12px; font-size: 14px; color: var(--muted);">A compact standard for award-tier website work.</p>
+      </div>
+      <div><h2>Install</h2><ul><li><a href="install.html">One-line command</a></li><li><a href="install.html#manual">Manual copy</a></li><li><a href="https://github.com/x-legion/god-tier-website/releases">Releases</a></li></ul></div>
+      <div><h2>Learn</h2><ul><li><a href="examples.html">Prompt examples</a></li><li><a href="gates.html">Gate contract</a></li><li><a href="docs/examples.md">Repository docs</a></li></ul></div>
+      <div><h2>Project</h2><ul><li><a href="https://github.com/x-legion/god-tier-website">GitHub repository</a></li><li><a href="DESIGN.md">Design contract</a></li><li><a href="GATE-REPORT.md">Gate report</a></li></ul></div>
+    </div>
+    <div class="shell footer-meta">MIT licensed. Award scores are self-assessments, not third-party judgements.</div>
+  </footer>
+</body>
+</html>

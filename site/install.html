@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install — god-tier-website</title>
+  <meta name="description" content="One-line install commands for the god-tier-website skill, plus project-local, no-install and manual options.">
+  <meta property="og:title" content="Install god-tier-website">
+  <meta property="og:type" content="website">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('gtw-theme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+        else if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-label="god-tier-website home">
+        <span class="wordmark-mark" aria-hidden="true">▚</span>
+        <span>god-tier<span class="wordmark-accent">/</span>website</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="install.html" aria-current="page">Install</a>
+        <a href="examples.html">Examples</a>
+        <a href="gates.html">Gates</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+        <span data-theme-label>Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="shell">
+        <span class="section-kicker">Install</span>
+        <h1>One line.<br>Any agent.</h1>
+        <p class="lede">The skills CLI clones the repository and links the <code>god-tier-website</code> skill into the agents it detects. No build step, no package manager in your project.</p>
+
+        <div class="code-block">
+          <div class="code-bar">
+            <span>Global install</span>
+            <button class="copy-btn" type="button" data-copy-target="cmd-install-global">
+              <span data-copy-label>Copy</span>
+              <span class="sr-only" aria-live="polite" data-copy-status></span>
+            </button>
+          </div>
+          <pre><code id="cmd-install-global">npx skills add x-legion/god-tier-website --skill god-tier-website -g -y</code></pre>
+        </div>
+
+        <p><a class="button button--primary" href="examples.html">Use it now</a> <a class="button" href="install.html#manual">Manual install</a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="variants-title">
+      <div class="shell">
+        <span class="section-kicker">Variants</span>
+        <h2 id="variants-title">Pick the scope.</h2>
+
+        <div class="feature-grid">
+          <article class="feature feature--lead" data-reveal>
+            <h3>Project-local, real files</h3>
+            <p>Use <code>--copy</code> when you want the skill committed with the project instead of symlinked from a cache.</p>
+            <div class="code-block">
+              <div class="code-bar"><span>Terminal</span><button class="copy-btn" type="button" data-copy-target="cmd-install-local"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+              <pre><code id="cmd-install-local">npx skills add x-legion/god-tier-website --skill god-tier-website -y --copy</code></pre>
+            </div>
+          </article>
+          <article class="feature" data-reveal>
+            <h3>Explicit URL</h3>
+            <p>The shorthand and the full GitHub URL are equivalent.</p>
+            <div class="code-block">
+              <div class="code-bar"><span>Terminal</span><button class="copy-btn" type="button" data-copy-target="cmd-install-url"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+              <pre><code id="cmd-install-url">npx skills add https://github.com/x-legion/god-tier-website --skill god-tier-website -g -y</code></pre>
+            </div>
+          </article>
+          <article class="feature" data-reveal>
+            <h3>No install</h3>
+            <p>Print the usage prompt without writing to an agent directory.</p>
+            <div class="code-block">
+              <div class="code-bar"><span>Terminal</span><button class="copy-btn" type="button" data-copy-target="cmd-install-use"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+              <pre><code id="cmd-install-use">npx skills use x-legion/god-tier-website@god-tier-website</code></pre>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="flags-title">
+      <div class="shell">
+        <span class="section-kicker">Flags</span>
+        <h2 id="flags-title">What the switches do.</h2>
+        <table class="flag-table">
+          <thead><tr><th scope="col">Flag</th><th scope="col">Effect</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Flag"><code>-g</code></td><td data-label="Effect">Install globally for the current user. Remove it for project scope.</td></tr>
+            <tr><td data-label="Flag"><code>-y</code></td><td data-label="Effect">Skip confirmation prompts.</td></tr>
+            <tr><td data-label="Flag"><code>--copy</code></td><td data-label="Effect">Copy files instead of symlinking them into agent directories.</td></tr>
+            <tr><td data-label="Flag"><code>-a &lt;agents&gt;</code></td><td data-label="Effect">Target specific agents, for example <code>-a claude-code cursor</code>. Use <code>-a '*'</code> for all detected agents.</td></tr>
+            <tr><td data-label="Flag"><code>--list</code></td><td data-label="Effect">List available skills without installing.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="manual" aria-labelledby="manual-title">
+      <div class="shell">
+        <span class="section-kicker">Manual path</span>
+        <h2 id="manual-title">If you do not want the CLI.</h2>
+        <p class="lede">Download a release archive, verify its checksum, then copy the runtime files into your agent's skills directory.</p>
+        <div class="code-block">
+          <div class="code-bar"><span>Terminal</span><button class="copy-btn" type="button" data-copy-target="cmd-install-verify"><span data-copy-label>Copy</span><span class="sr-only" aria-live="polite" data-copy-status></span></button></div>
+          <pre><code id="cmd-install-verify">sha256sum -c checksums.sha256
+cp -R SKILL.md references scripts templates DEST/</code></pre>
+        </div>
+        <div class="note" data-reveal>
+          <p>The skills CLI clones the whole repository. <code>research/</code> ships in the clone as an audit trail but is not needed at runtime. Generated <code>dist/</code> and <code>installer/results/</code> are excluded from the repository.</p>
+        </div>
+        <p style="margin-top: 20px;"><a href="https://github.com/x-legion/god-tier-website/releases">Open releases →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <a class="wordmark" href="index.html"><span class="wordmark-mark" aria-hidden="true">▚</span><span>god-tier<span class="wordmark-accent">/</span>website</span></a>
+        <p style="margin-top: 12px; font-size: 14px; color: var(--muted);">A compact standard for award-tier website work.</p>
+      </div>
+      <div><h2>Install</h2><ul><li><a href="install.html">One-line command</a></li><li><a href="#manual">Manual copy</a></li><li><a href="https://github.com/x-legion/god-tier-website/releases">Releases</a></li></ul></div>
+      <div><h2>Learn</h2><ul><li><a href="examples.html">Prompt examples</a></li><li><a href="gates.html">Gate contract</a></li><li><a href="docs/installation.md">Repository docs</a></li></ul></div>
+      <div><h2>Project</h2><ul><li><a href="https://github.com/x-legion/god-tier-website">GitHub repository</a></li><li><a href="DESIGN.md">Design contract</a></li><li><a href="GATE-REPORT.md">Gate report</a></li></ul></div>
+    </div>
+    <div class="shell footer-meta">MIT licensed. Award scores are self-assessments, not third-party judgements.</div>
+  </footer>
+</body>
+</html>
