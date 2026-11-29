@@ -1,74 +1,42 @@
 {
-  "index.html": {
-    "violations": [],
-    "passes": 24,
-    "incomplete": [
-      {
-        "id": "color-contrast",
-        "nodes": 2,
-        "targets": [
-          [
-            "a[aria-label=\"god-tier-website home\"] > .wordmark-mark[aria-hidden=\"true\"]"
-          ],
-          [
-            ".footer-grid > div:nth-child(1) > .wordmark[href=\"index.html\"] > .wordmark-mark[aria-hidden=\"true\"]"
-          ]
-        ]
-      }
-    ]
-  },
-  "install.html": {
-    "violations": [],
-    "passes": 22,
-    "incomplete": [
-      {
-        "id": "color-contrast",
-        "nodes": 2,
-        "targets": [
-          [
-            "a[aria-label=\"god-tier-website home\"] > .wordmark-mark[aria-hidden=\"true\"]"
-          ],
-          [
-            ".footer-grid > div:nth-child(1) > .wordmark[href=\"index.html\"] > .wordmark-mark[aria-hidden=\"true\"]"
-          ]
-        ]
-      }
-    ]
-  },
   "examples.html": {
-    "violations": [],
-    "passes": 25,
     "incomplete": [
       {
         "id": "color-contrast",
-        "nodes": 2,
-        "targets": [
-          [
-            "a[aria-label=\"god-tier-website home\"] > .wordmark-mark[aria-hidden=\"true\"]"
-          ],
-          [
-            ".footer-grid > div:nth-child(1) > .wordmark[href=\"index.html\"] > .wordmark-mark[aria-hidden=\"true\"]"
-          ]
-        ]
+        "nodes": 2
       }
-    ]
+    ],
+    "passes": 27,
+    "violations": []
   },
   "gates.html": {
-    "violations": [],
-    "passes": 22,
     "incomplete": [
       {
         "id": "color-contrast",
-        "nodes": 2,
-        "targets": [
-          [
-            "a[aria-label=\"god-tier-website home\"] > .wordmark-mark[aria-hidden=\"true\"]"
-          ],
-          [
-            ".footer-grid > div:nth-child(1) > .wordmark[href=\"index.html\"] > .wordmark-mark[aria-hidden=\"true\"]"
-          ]
-        ]
+        "nodes": 2
       }
-    ]
+    ],
+    "passes": 23,
+    "violations": []
+  },
+  "index.html": {
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ],
+    "passes": 25,
+    "violations": []
+  },
+  "install.html": {
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ],
+    "passes": 23,
+    "violations": []
   }
 }

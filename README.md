@@ -22,7 +22,7 @@ See [docs/installation.md](docs/installation.md) for the no-install prompt, agen
 
 ```bash
 bash check.sh          # validate manifest, hashes, gates and installer dry-run
-bash package.sh        # build dist/god-tier-website-v4.1.1.tar.gz and .zip
+bash package.sh        # build dist/god-tier-website-v4.2.0.tar.gz and .zip
 ```
 
 See `DEPLOYMENT.md` for the target-directory install step and what is excluded from the package.

@@ -9,4 +9,4 @@ Baseline: an ordinary AI landing page with a gradient hero, a default sans headl
 | Spacing | Uniform card padding with sections that touch | 4px scale, 48/64px section rhythm, asymmetric bento instead of three equal cards | `index.html`, `DESIGN.md` |
 | Signature | Gradient blob or marquee with no content job | Q-gate ledger: ten named product gates, used in the hero and expanded on the gates page | `index.html`, `gates.html` |
 
-Verdict: the structural delta is documented and visible in the captures. Per Q3/Q10, a final PASS still requires a fresh visual score ≥90/100 with zero FAIL axes; the last completed visual verdict was 88/100 with no Blocker or High defects. A final signature refinement was applied and recaptured, but a fresh scored verdict was not obtained before publication.
+Verdict: the structural delta is documented and visible in the captures. The signature is now a full-width ten-gate ledger plus a named-artifact card that fills the lower-right region. Per Q3/Q10, a final PASS still requires a fresh visual score ≥90/100 with zero FAIL axes; three repair rounds are exhausted and the final scored verdict is pending (`evidence/critique-rounds.md`).
