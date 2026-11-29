@@ -21,14 +21,14 @@ Date: 2026-11-28. Scope: the static site in `site/`, built with the v4.0 skill i
 |---|---|---|
 | Q1 A11y | PASS | axe-core 4.14.1 on all four pages: 0 violations; 24/22/25/22 passes. One `color-contrast` incomplete per page on the `aria-hidden` wordmark glyph, not critical or serious. 390px: 0 small targets, no overflow. |
 | Q2 Perf | UNVERIFIED | Lab only: DCL 43ms, 2 resources, 18,779 B transfer, 0 long tasks observed. No field p75 INP/LCP/CLS; LCP and CLS observers did not emit a value. One budget veto recorded in DESIGN.md: no GPU hero canvas. |
-| Q3 Visual | UNVERIFIED | Initial 1440px critique found 6 major defects; repairs applied and recaptured at 1440/768/390 and dark. Final visual verdict not yet recorded. |
+| Q3 Visual | UNVERIFIED | Last completed visual verdict: 88/100, zero Blocker or High defects, gate ledger reads as an intentional signature and headline scale is balanced. Below the ≥90 bar, so no PASS. A final gate-typography refinement was applied and recaptured; a fresh scored verdict was not obtained before publication. |
 | Q4 No slop | PASS | `DESIGN.md` names Linear, Stripe Docs, Vercel Docs and an ordinary-output baseline; model default overridden with hex palette, font stack and radius knob. Refused patterns are written as reviewable rules. |
 | Q5 Motion | PASS | One signature reveal (opacity + translateY, 220ms `cubic-bezier(.2,.7,.2,1)`); micro 140ms; theme 160ms; reduced-motion branch rendered with opacity `1` and transform `none`. |
 | Q6 Award | UNVERIFIED | Per-axis self-assessment not yet scored against the captured frames. |
 | Q7 GPU | N/A | No GPU, WebGL, shader or canvas feature ships. The capability/fallback contract does not apply; no blank canvas risk exists. |
 | Q8 Motion | PASS | Animation audit: only opacity/transform reveal; no scroll-linked interpolation, no rAF loop, no autoplay, text opacity ends at 1, no view transitions. 0 long tasks observed in lab. |
 | Q9 Content | PASS | `PROVENANCE.md` has 21 sourced rows and zero fictional rows. No third-party logo, testimonial, customer count or outcome boast appears. |
-| Q10 Taste | UNVERIFIED | Taste-delta table against the named baseline not yet scored from the final captures. |
+| Q10 Taste | UNVERIFIED | `TASTE-DELTA.md` documents hierarchy, type, spacing and signature against the named baseline. Structural delta is visible; final scored PASS still requires a fresh ≥90 visual verdict. |
 
 ## Captures
 

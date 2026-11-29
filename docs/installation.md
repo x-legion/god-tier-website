@@ -47,7 +47,7 @@ This prints the usage prompt without writing a skill into an agent directory.
 
 ## Manual install from a release
 
-Download `god-tier-website-v4.1.0.tar.gz` from the [v4.1.0 release](https://github.com/x-legion/god-tier-website/releases/tag/v4.1.0), verify it with `sha256sum -c checksums.sha256`, then copy `SKILL.md`, `references/`, `scripts/` and `templates/` into your agent's skills directory.
+Download `god-tier-website-v4.1.1.tar.gz` from the [v4.1.1 release](https://github.com/x-legion/god-tier-website/releases/tag/v4.1.1), verify it with `sha256sum -c checksums.sha256`, then copy `SKILL.md`, `references/`, `scripts/` and `templates/` into your agent's skills directory.
 
 For this Hermes profile:
 
